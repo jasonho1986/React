@@ -1,0 +1,773 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script F12 Console World</title>
+    <script>
+
+// /let number1, number2;
+// number1 = Number(prompt("Enter a number: "));
+// number2 = Number(prompt("Enter a second number: "));
+
+// if (number1 > number2){
+//     console.log(`${number1} is bigger than ${number2}`)
+
+//     } else if (number1 === number2) {
+//     console.log(`${number2} is equal to ${number1}`);
+// }
+//  else {
+//     console.log(`${number2} is bigger than ${number1}`)
+// }
+
+// </script>
+// <script>
+//         let day = Number(prompt("Enter a day (1-7): "));
+// switch(day){
+//     case 1:
+//         console.log("Monday");
+//         break;
+//     case 2:
+//         console.log("Tuesday");
+//         break;
+//     case 3:
+//         console.log("Wednesday");
+//         break;
+//     case 4:
+//         console.log("Thursday");
+//         break;
+//     case 5:
+//         console.log("Friday");
+//         break;
+//     case 6:
+//     case 7:
+//         console.log("Weekend");
+//         break;
+//     default:
+//         console.log("Invalid day");
+//         break;
+// }
+
+// </script>
+// <script>
+// let grade = String(prompt("Enter your grade: ")).toUpperCase();
+
+// switch (grade) {
+//     case "A":
+//         console.log("Excellent!");
+//         break;
+//     case "B":
+//         console.log("Good job!");
+//         break;
+//     case "C":
+//         console.log("You passed!");
+//         break;
+//     default:
+//         console.log("Keep trying!");
+//         // The 'break' here is redundant as it's the last case.
+// }
+// </script>
+<!-- 
+<script>
+let myArray = [44, 5, 6, 10, 12];
+let total = 0;
+
+for (let i = 0; i < myArray.length; i++){
+    total += myArray[i];
+    console.log(total);
+}
+
+</script> -->
+
+<!-- 
+<script>
+let number2 = 0;
+let total2 = 0;
+
+while (number2 < 8) {
+    number2 = Math.floor(Math.random() * 10 + 1);
+    console.log(number2);
+    total2 += number2;
+}
+
+console.log("The sum of number < 8 is " + total2);
+
+</script> -->
+
+<!-- <script>let number11 = 3;
+let number22 = 5;
+console.log(number11 === number22);
+console.log(number11 !== number22);
+console.log(number11 > number22);
+console.log(number11 <= number22);</script>
+
+
+<script> -->
+<!-- let num = 3;
+
+if (num > 0 && num < 10){
+    console.log("Number is above zero but below 10.");
+} else {
+    console.log("Number is not in the range.");
+}
+
+if (num === 3 || num === 7){
+    console.log("Number is either 3 or 7.");
+} else {
+    console.log("Number doesn't match with any target value.");
+}
+</script> --> 
+<!-- 
+<script>
+    // Starter code
+let age = Number(prompt("Enter your age: "));
+
+// TODO: Complete the if-else statements
+// Age categories:
+// 0-12: Child
+// 13-19: Teenager
+// 20-64: Adult
+// 65+: Senior
+// Invalid: Less than 0
+
+if (age >= 0 && age <= 12) {
+    console.log("Child");
+} else if (age >= 12 && age <= 17) {
+    console.log("Teenager");
+} else if (age >= 18 && age <= 50) {
+    console.log("Adult");
+} else if (age >= 50 && age <= 100) {
+    console.log("Senior");
+} else {
+    console.log("Invalid age");
+}
+</script>
+
+<script>
+function printName(){
+    console.log("My name is Ted");
+}
+
+printName();
+</script>
+<script>function printName(myName){
+    console.log("My name is " + myName);
+}
+
+printName("Jacky");
+</script>
+
+<script>
+    function addition(num1, num2){
+    let result = num1 + num2;
+    return result;
+}
+
+let additionResult = addition(5, 9);
+console.log("The addition result is " + additionResult);
+</script> -->
+
+<!-- <script>
+let addition = function (num1, num2){
+    return num1 + num2;
+};
+
+console.log("The addition result is " + addition(10, 10));
+
+</script> -->
+
+<!-- <script>
+    let greet = () => "Good Morning";
+let message = greet();
+console.log(message);
+
+let addition = (num1, num2) => num1 + num2;
+let calcResult = addition(5, 6);
+console.log(calcResult);
+
+let num = 12;
+let checkEven = (num % 2 === 0) ?
+    () => console.log("Even") :
+    () => console.log("Odd");
+
+checkEven();
+</script> -->
+<!-- 
+<script>
+    // 1. Team Member Data Object
+const teamMember = {
+    firstName: "Jaaaaason",
+    lastName: "Ho",
+    age: 38,
+    occupation: "AI Developer",
+    favoriteFoods: ["Pizza", "Tacos", "Ice Cream", "Nasi Lemak"], // Has 3 favorite foods
+    pets: ["0"] // Has 2 pets
+};
+
+// -------------------------------------------------------------
+// 2. Full Name Display Function
+// -------------------------------------------------------------
+/**
+ * Displays the member's full name.
+ * @param {object} member - The team member object.
+ * @returns {string} The full name.
+ */
+function getFullName(member) {
+    return `${member.firstName} ${member.lastName}`;
+}
+
+// -------------------------------------------------------------
+// 3. Full Name Vowel Count Function
+// -------------------------------------------------------------
+/**
+ * Counts the number of vowels (A, E, I, O, U) in the member's full name.
+ * @param {object} member - The team member object.
+ * @returns {number} The count of vowels.
+ */
+function countFullNameVowels(member) {
+    const fullName = getFullName(member).toLowerCase();
+    // Regular expression: /[aeiou]/g matches all vowels globally.
+    const vowels = fullName.match(/[aeiou]/g);
+    
+    // Return the count, or 0 if no vowels are found (match returns null).
+    return vowels ? vowels.length : 0;
+}
+
+function countFullNameSyllables(member) {
+    // 1. Get the full name and convert to lowercase for analysis
+    const fullName = getFullName(member).toLowerCase();
+    
+    // 2. Split the full name into individual words
+    const words = fullName.split(/\s+/).filter(word => word.length > 0);
+    
+    let totalSyllables = 0;
+
+    // 3. Iterate over each word to estimate its syllables
+    for (const word of words) {
+        // Regex: Find groups of consecutive vowels (a, e, i, o, u, y)
+        // 'y' is included as it often acts as a vowel in syllable counting.
+        let vowelGroups = word.match(/[aeiouy]+/g);
+        let wordSyllableCount = vowelGroups ? vowelGroups.length : 0;
+        
+        // Rule 1: Adjust for silent 'e' at the end of a word (e.g., "love", "make").
+        // We ensure the count is greater than 1, and it's not a common exception like "le" (e.g., "table").
+        if (word.endsWith('e') && wordSyllableCount > 1 && !word.endsWith('le')) {
+            wordSyllableCount--;
+        }
+        
+        // Rule 2: Ensure any non-empty word has at least 1 syllable (e.g., "the", "a").
+        if (wordSyllableCount === 0 && word.length > 0) {
+            wordSyllableCount = 1;
+        }
+        
+        totalSyllables += wordSyllableCount;
+    }
+
+    return totalSyllables;
+}
+
+// -------------------------------------------------------------
+// 4. Food Lover Check Function
+// -------------------------------------------------------------
+/**
+ * Checks if the member is a food lover (defined as having more than one favorite food).
+ * @param {object} member - The team member object.
+ * @returns {boolean} True if they have > 1 favorite food, otherwise false.
+ */
+function isFoodLover(member) {
+    // Check the length of the favoriteFoods array.
+    return member.favoriteFoods && member.favoriteFoods.length > 1;
+}
+
+// -------------------------------------------------------------
+// 5. Pet Lover Check Function
+// -------------------------------------------------------------
+/**
+ * Checks if the member is a pet keeper (defined as having more than one pet).
+ * @param {object} member - The team member object.
+ * @returns {boolean} True if they have > 1 pet, otherwise false.
+ */
+function isPetLover(member) {
+    // Check the length of the pets array.
+    return member.pets && member.pets.length > 1;
+}
+
+// -------------------------------------------------------------
+// 6. Displaying the Results
+// -------------------------------------------------------------
+
+console.log(`Member First Name: ${teamMember.firstName} .`);
+
+// 1. Full Name Display
+const fullName = getFullName(teamMember);
+console.log(`Full Name: ${fullName}`);
+
+// 2. Full Name Vowel Count E.g A,E,I,O,U based on ur name. Jason Ho = 3 vowels
+const vowelCount = countFullNameVowels(teamMember);
+console.log(`Total Vowel Count in Full Name: ${vowelCount}`);
+const totalSyllables = countFullNameSyllables(teamMember);
+console.log(`Syallable Only Count in Full Name: ${totalSyllables}`);
+
+// 3. Food Lover Check
+const foodLoverStatus = isFoodLover(teamMember) ? "Yes, definitely a food lover!" : "No, only a few favorite foods.";
+console.log(`Food Lover Status: ${foodLoverStatus}`);
+
+// 4. Pet Lover Check
+const petLoverStatus = isPetLover(teamMember) ? "Yes, a proud pet keeper!" : "No, not a pet keeper.";
+console.log(`Pet Lover Status: ${petLoverStatus}`);
+</script> -->
+<!-- 
+<script>let addition = function (num1, num2) {
+    return num1 + num2;
+};
+console.log("The addition result is " + addition(8, 9));
+
+</script> -->
+
+<!-- 
+<script>
+// Initiate counter
+let counter = 0;
+
+// Function to increment counter
+function add() {
+    counter += 1;
+}
+
+// Call add() 3 times
+add();
+add();
+add();
+
+console.log("The global counter is: " + counter)
+</script> -->
+
+<!-- 
+<script>
+function myCounter() {
+    let counter = 0;
+    return function() {
+        counter++;
+        return counter;
+    };
+}
+const add = myCounter();
+
+// Private variable memory
+console.log("The global counter is: " + add())
+console.log("The global counter is: " + add())
+console.log("The global counter is: " + add())
+console.log("The global counter is: " + add())
+
+// Trying to access private memory
+console.log("Assessing counter" + counter)
+</script>
+
+
+<script>
+
+    // Callback function, passed as a
+// parameter in the higher order function
+function callbackFunction() {
+    console.log('I am a callback function');
+}
+
+// higher order function
+function higherOrderFunction(func) {
+    console.log('I am higher order function')
+    func()
+}
+
+higherOrderFunction(callbackFunction);
+
+</script> -->
+
+
+
+
+<!-- 
+<script>
+const radius = [2, 4];
+
+// function to calculate area of the circle
+const calculateArea = function (radius) {
+    const output = [];
+    for (let i = 0; i < radius.length; i++) {
+        output.push(Math.PI * radius[i] * radius[i]);
+    }
+    return output;
+}
+
+// function to calculate diameter of the circle
+const calculateDiameter = function (radius) {
+    const output = [];
+    for (let i = 0; i < radius.length; i++) {
+        output.push(2 * radius[i]);
+    }
+    return output;
+}
+
+console.log(calculateArea(radius));
+console.log(calculateDiameter(radius));
+
+</script>
+
+<script>
+    let counter = 10
+
+function reduceToZero(n) {
+    // Recursive stopper - base condition
+    if (n === 0) {
+        console.log("It's Time")
+        return
+    }
+    console.log("Current value is: " + n)
+
+    // Recursive calling
+    reduceToZero(n - 1)
+}
+
+reduceToZero(counter)
+</script> -->
+
+<!-- <script>
+    class Member {
+    // The constructor method is special. It runs when a new object is created.
+    // It's used to initialize the object's properties.
+    constructor(firstName, lastName) {
+        // Private attribute
+        this._firstName = firstName;
+        this._lastName = lastName;
+    }
+}
+
+</script> -->
+<!-- 
+<script>class Member {
+    // The constructor method is special. It runs when a new object is created.
+    // It's used to initialize the object's properties.
+    constructor(firstName, lastName) {
+        // Private attribute
+        this._firstName = firstName;
+        this._lastName = lastName;
+    }
+    // Create Method
+    greet() {
+        console.log(`Hello my name is ${this._firstName} ${this._lastName}`)
+    }
+}
+
+</script> -->
+
+<!-- 
+<script>
+class Member {
+    constructor(firstName, lastName) {
+        this._firstName = firstName;
+        this._lastName = lastName;
+    }
+    greet() {
+        console.log(`Hello my name is ${this._firstName} ${this._lastName}`)
+    }
+}
+
+// Instantiate class instance
+let member1 = new Member("Jason", "Ho");
+console.log(member1.greet())
+
+</script> -->
+<!-- 
+<script>
+    class Member {
+    constructor(firstName, lastName) {
+        this._firstName = firstName;
+        this._lastName = lastName;
+    }
+
+    // Define Getter
+    get firstName() {
+        return this._firstName;
+    }
+
+    // Define Setter
+    set firstName(firstName) {
+        if (typeof firstName === 'string' && firstName.length > 0) {
+            console.log(firstName.length)
+            this._firstName = firstName;
+        } else {
+            this._firstName = "John"
+        }
+    }
+      get lastName() { 
+        return this._lastName;
+    }
+          set lastName(lastName) {
+        if (typeof lastName === 'string' && lastName.length > 0) {
+            console.log(lastName.length)
+            this._lastName = lastName;
+        } else {
+            this._lastName = "Hoeee"
+        }
+    }
+
+    greet() {
+        console.log(`Hello my name is ${this._firstName} ${this._lastName}`)
+    }
+    }
+
+// Instantiate class instance
+let member1 = new Member("Jason", "Bravo");
+let member2 = new Member("Jason", "Bravo");
+
+member1.greet();
+
+// Assessing first name
+console.log(`Assessing first name: ${member1.firstName}`)
+console.log(`Assessing last name: ${member1.lastName}`)
+
+// Changing first name
+member1.firstName = 3
+console.log(`New first name: ${member1.firstName}`)
+
+member1.firstName = ""
+console.log(`New first name: ${member1.firstName}`)
+
+member1.lastName = ""
+console.log(`New Last name: ${member1.lastName}`)
+
+</script>
+<!-- 
+<script>// Pure function
+function fullName(firstName, lastName) {
+    return `${firstName} ${lastName}`
+}</script> -->
+
+<script>
+
+const xs = [1, 2, 3, 4, 5];
+
+// pure
+xs.slice(0, 3); // [1,2,3]
+xs.slice(0, 3); // [1,2,3]
+xs.slice(0, 3); // [1,2,3]
+
+// impure
+xs.splice(0, 3); // [1,2,3]
+xs.splice(0, 3); // [4,5]
+xs.splice(0, 3); // []
+</script>
+
+<!-- <script>
+    const originalArray = ['a', 'b', 'c', 'd', 'e'];
+
+// Start at index 2 ('c'), delete 2 elements ('c' and 'd'), and insert 'X' and 'Y'
+const deletedElements = originalArray.splice(2, 2, 'X', 'Y'); 
+
+console.log(deletedElements);  // Output: ['c', 'd'] (The deleted items)
+console.log(originalArray);    // Output: ['a', 'b', 'X', 'Y', 'e'] (Original is modified)
+</script> -->
+<!-- 
+<script>
+    // your normal function
+const add = (a, b) => {
+    return a + b;
+}
+console.log(add(1, 2));
+</script>
+
+<script>
+    const apiUrl =
+    "https://jsonplaceholder.typicode.com/users";
+
+function fetchData(url, callback) {
+    fetch(url)
+        .then(response => response.json())
+        .then(data => callback(data))
+        .catch(error => callback(error));
+}
+
+fetchData(apiUrl, (data) => {
+    console.log(data);
+})
+
+console.log("This line will be excuted immediately.");
+</script> --> 
+
+<script>
+    /**
+ * =========================================================
+ * 1. Object-Oriented Programming (OOP): The TeamMember Class
+ * =========================================================
+ * Defines the TeamMember class with a constructor and methods for data manipulation.
+ */
+class TeamMember {
+    // Constructor accepts a data object and assigns properties
+    constructor(data) {
+        // Assign all raw data properties to the instance
+        this.id = data.id;
+        this.firstName = data.firstName;
+        this.lastName = data.lastName;
+        this.hobbies = data.hobbies;
+        this.favouriteFoods = data.favouriteFoods;
+        this.pets = data.pets;
+    }
+
+    // Method 1: fullName() - Returns "LastName, FirstName"
+    // Demonstrates simple property access.
+    fullName() {
+        return `${this.lastName}, ${this.firstName}`;
+    }
+
+    // Method 2: hasHobby(hobby) - Returns true if the hobby exists.
+    // Demonstrates functional approach using Array.prototype.includes.
+    hasHobby(hobby) {
+        return this.hobbies.includes(hobby);
+    }
+
+    // Method 3: addPet(petName) - Adds a pet to the array.
+    // Demonstrates state mutation within the object.
+    addPet(petName) {
+        if (typeof petName === 'string' && petName.trim() !== '') {
+            this.pets.push(petName.trim());
+        }
+    }
+
+    // Method 4: getSummary() - Returns a descriptive string.
+    getSummary() {
+        const petCount = this.pets.length;
+        const hobbyCount = this.hobbies.length;
+        // Conditional pluralization for 'pet'
+        const petPlural = petCount === 1 ? 'pet' : 'pets';
+
+        return `${this.firstName} ${this.lastName} has ${hobbyCount} hobbie(s) and ${petCount} ${petPlural}.`;
+    }
+
+    // Method 5: clearPetsRecursive() - Clears pets array using a recursive helper.
+    // Demonstrates using a method to call a recursive process to change state.
+    clearPetsRecursive() {
+        // Recursive helper function (Functional Programming technique)
+        const recursivelyClear = (arr) => {
+            if (arr.length === 0) {
+                return []; // Base case: array is empty, return it
+            }
+            arr.pop(); // Mutate the array by removing the last element
+            return recursivelyClear(arr); // Recursive step
+        };
+
+        // Mutate the instance property 'pets' using the recursive function
+        this.pets = recursivelyClear(this.pets);
+    }
+}
+
+
+/**
+ * =========================================================
+ * 2. Asynchronous Programming (Async/Await and fetch)
+ * =========================================================
+ * Fetches placeholder user data and processes it.
+ */
+
+const API_URL = "api.json"; // Use a relative path, not a full file system path
+
+// Asynchronous programming using async/await
+async function fetchLocalData() {
+    console.log("Attempting to fetch data via local HTTP server...");
+    try {
+        // 1. Await the response from the local server
+        const response = await fetch(API_URL);
+
+        // 2. Check for HTTP errors (e.g., 404 Not Found)
+        if (!response.ok) {
+            throw new Error(`HTTP error! Status: ${response.status}. Ensure your local server is running and the file path is correct.`);
+        }
+
+        // 3. Await the conversion of the response body to a JavaScript object (JSON)
+        const data = await response.json();
+        
+        console.log("Successfully fetched data:");
+        console.log(data);
+        
+        return data;
+    } catch (error) {
+        console.error("Fetch failed (Did you run a local server like live-server?):", error);
+    }
+}
+
+fetchLocalData();
+
+
+        
+        // Use functional array methods (map) to transform raw data into TeamMember objects
+        const teamMembers = rawData.map(user => {
+            // Mock up the extra data required by the TeamMember class for demonstration
+            return new TeamMember({
+                id: user.id,
+                firstName: user.name.split(' ')[0],
+                lastName: user.name.split(' ').slice(1).join(' ') || 'N/A',
+                hobbies: ['Coding', 'Reading', 'Gaming'], // Sample data
+                favouriteFoods: ['Pizza', 'Sushi'],      // Sample data
+                pets: ['Dog', 'Cat', 'Monkey', 'Turtle']                     // Sample data
+            });
+        });
+
+        console.log(`Successfully fetched and created ${teamMembers.length} team members.`);
+        return teamMembers;
+
+    } catch (error) {
+        console.error("Failed to fetch team members:", error);
+        return [];
+    }
+}
+
+
+/**
+ * =========================================================
+ * 3. EXECUTION AND DEMONSTRATION
+ * =========================================================
+ */
+async function runDemonstration() {
+    // 1. Fetch and create team member objects
+    const team = await fetchTeamMembers(URL);
+
+    if (team.length === 0) return;
+
+    // We'll use the first member for demonstration
+    const member = team[0];
+    
+    // --- OOP Method Demonstrations ---
+    console.log("\n--OOP METHOD DEMONSTRATIONS ---");
+    
+    // fullName()
+    console.log(`Full Name: ${member.fullName()}`); // Output: "Leanne Graham, Leanne"
+
+    // hasHobby()
+    console.log(`Has 'Reading' hobby? ${member.hasHobby('Reading')}`); // Output: true
+    console.log(`Has 'Hiking' hobby? ${member.hasHobby('Hiking')}`);   // Output: false
+
+    // addPet() - Demonstrating State Mutation
+    member.addPet('Hamster');
+    console.log(`Pets after addition: ${member.pets.join(', ')}`); // Output: Dog, Cat, Hamster
+
+    // getSummary()
+    console.log(`Summary: ${member.getSummary()}`); // Output: Leanne Graham has 3 hobbie(s) and 3 pets.
+    
+    // --- Recursive & State Mutation Demonstration ---
+    console.log("\n--RECURSIVE METHOD DEMONSTRATION ---");
+    
+    // Clear pets array using recursion
+    console.log(`Pets BEFORE recursion: ${member.pets.join(', ')}`);
+    member.clearPetsRecursive();
+    console.log(`Pets AFTER recursion: ${member.pets.join(', ')} (Array is empty)`);
+    
+    // getSummary() after state mutation
+    console.log(`Summary after clearing pets: ${member.getSummary()}`); // Output: Leanne Graham has 3 hobbie(s) and 0 pets.
+}
+
+runDemonstration();
+</script>
+
+
+<body>
+    <h1> F12 Console World</h1>
+</body>
+
+</html>

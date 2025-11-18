@@ -1,0 +1,98 @@
+/* Container for the entire gallery */
+.image-gallery-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  /* Make the container focusable for keyboard events to work reliably in some cases */
+  outline: none; 
+}
+
+/* Main Image Viewer Section */
+.main-image-viewer {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 600px; /* Adjust based on your preferred aspect ratio */
+  margin-bottom: 15px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image covers the container */
+  display: block;
+  border-radius: 4px;
+}
+
+/* Navigation Buttons */
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  z-index: 10;
+  font-size: 1.5rem;
+  line-height: 1;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.nav-button:hover,
+.nav-button:focus {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.prev-button {
+  left: 10px;
+}
+
+.next-button {
+  right: 10px;
+}
+
+/* Thumbnail Bar */
+.thumbnail-bar {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto; /* Allows horizontal scrolling for many thumbnails */
+  padding: 5px 0;
+  width: 100%;
+  justify-content: center;
+}
+
+.thumbnail {
+  width: 100px; /* Fixed width for thumbnails */
+  height: 75px; /* Fixed height for thumbnails */
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  opacity: 0.7;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+
+.thumbnail.active,
+.thumbnail:hover {
+  border-color: #007bff; /* Highlight color for active/hovered thumbnail */
+  opacity: 1;
+}
+
+.image-indicator {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #555;
+}

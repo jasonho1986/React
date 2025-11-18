@@ -1,0 +1,159 @@
+.chat-container {
+  width: 350px;
+  height: 500px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* --- Header & Status --- */
+
+.chat-header {
+  padding: 10px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+.chat-header.online {
+  background-color: #4CAF50; /* Green for online */
+}
+
+.chat-header.offline {
+  background-color: #f44336; /* Red for offline */
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer; /* To indicate it's clickable for simulation */
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.dot.online {
+  background-color: white; /* White dot on green background */
+}
+
+.dot.offline {
+  background-color: white; /* White dot on red background */
+}
+
+/* --- Messages --- */
+
+.chat-messages {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background-color: #f8f8f8;
+}
+
+.message {
+  max-width: 80%;
+  margin-bottom: 10px;
+  display: flex;
+}
+
+.message.received {
+  justify-content: flex-start;
+}
+
+.message-content {
+  background-color: #e0e0e0;
+  padding: 8px 12px;
+  border-radius: 18px;
+  position: relative;
+}
+
+.message-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.message-time {
+  display: block;
+  font-size: 10px;
+  color: #777;
+  text-align: right;
+  margin-top: 4px;
+}
+
+/* --- Typing Indicator --- */
+
+.typing-indicator {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: #fff;
+  border-radius: 18px;
+  width: fit-content;
+  margin-bottom: 10px;
+}
+
+.typing-indicator .dot {
+  background-color: #333;
+  margin: 0 2px;
+  animation: bounce 0.5s infinite alternate;
+}
+
+.typing-indicator .dot:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.typing-indicator .dot:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+@keyframes bounce {
+  to {
+    transform: translateY(-5px);
+  }
+}
+
+.typing-indicator span {
+  font-size: 14px;
+  color: #333;
+  margin-left: 8px;
+}
+
+/* --- Footer --- */
+
+.chat-footer {
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  display: flex;
+}
+
+.chat-footer input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.chat-footer button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.chat-footer button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

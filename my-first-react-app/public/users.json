@@ -1,0 +1,19 @@
+{
+  "id": 1,
+  "name": "John Doe",
+  "username": "johndoe",
+  "email": "john.doe@example.com",
+  "address": {
+    "street": "123 Main St",
+    "suite": "Apt. 4B",
+    "city": "Anytown",
+    "zipcode": "12345-6789"
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "johndoe.org",
+  "company": {
+    "name": "Acme Solutions",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}

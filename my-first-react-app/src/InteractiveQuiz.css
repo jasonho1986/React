@@ -1,0 +1,116 @@
+/* --- 1. Global Styles and Layout --- */
+.interactive-quiz-app {
+    font-family: 'Arial', sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.interactive-quiz-app h1 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* --- 2. Quiz Interface & Question Area --- */
+.quiz-interface {
+    padding: 20px;
+}
+
+.question-area h3 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* --- 3. Options (Buttons) --- */
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.option-button {
+    background-color: #fff;
+    color: #333;
+    padding: 15px 20px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.option-button:hover:not(.selected) {
+    background-color: #e9e9e9;
+    border-color: #007bff;
+}
+
+/* Style for the selected answer */
+.option-button.selected {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+    transform: scale(1.02);
+}
+
+.key-hint {
+    font-weight: bold;
+    margin-right: 15px;
+    color: #888; /* Default color */
+    min-width: 25px;
+    text-align: center;
+}
+
+.option-button.selected .key-hint {
+    color: white; /* Key hint color changes when selected */
+}
+
+
+/* --- 4. Navigation and Validation --- */
+.next-button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.next-button:hover {
+    background-color: #218838;
+}
+
+.error-message {
+    color: #dc3545;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* --- 5. Timer and Progress Bar --- */
+.timer {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #007bff;
+    padding: 10px

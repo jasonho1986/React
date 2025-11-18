@@ -1,0 +1,212 @@
+/* General Resets and Base Styles */
+:root {
+    --primary-color: #FFCC00; /* Cat Treat Yellow */
+    --secondary-color: #00A693; /* Energetic Teal */
+    --background-color: #F8F8F8; /* Light Gray Background */
+    --text-color: #333333; /* Dark Gray Text */
+    --border-radius: 8px;
+    --spacing: 20px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* --- Navigation Component Styling --- */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px var(--spacing);
+    background-color: var(--secondary-color);
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav h1 {
+    font-size: 1.8em;
+    color: white;
+    font-family: 'Georgia', serif; /* A fancier font for the title */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Page Layout and General Content Styling --- */
+
+.page-container {
+    padding: var(--spacing);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: var(--spacing);
+}
+
+h3 {
+    color: var(--secondary-color);
+    margin-top: var(--spacing);
+    margin-bottom: 10px;
+}
+
+/* --- Component Specific Styling (e.g., Home/Featured Cat) --- */
+
+/* Featured Cat Card */
+.featured-cat-card {
+    border: 1px solid #e0e0e0;
+    border-radius: var(--border-radius);
+    padding: var(--spacing);
+    max-width: 350px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.featured-cat-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* User Profile Styling */
+.profile-info {
+    border: 3px dashed var(--primary-color);
+    background-color: #fffacd; /* Light Yellow */
+    padding: var(--spacing);
+    max-width: 450px;
+    border-radius: var(--border-radius);
+    font-size: 1.1em;
+}
+
+.profile-info p {
+    margin: 5px 0;
+}
+
+/* --- Form and Input Styling (Contact Page) --- */
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    gap: 15px;
+    padding: var(--spacing);
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+}
+
+label {
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+input[type="text"], textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 100%;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e6b800; /* A slightly darker yellow */
+}
+
+/* --- Search Page Cat Cards --- */
+
+.cat-card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing);
+}
+
+.cat-card-list > div {
+    flex: 1 1 250px; /* Allows cards to wrap and grow */
+    border: 2px solid var(--secondary-color);
+    padding: 15px;
+    border-radius: var(--border-radius);
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Dashboard Styling --- */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing);
+    margin-bottom: var(--spacing);
+}
+
+.dashboard-grid > div {
+    border: 3px solid var(--secondary-color);
+    background-color: white;
+    padding: var(--spacing);
+    text-align: center;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-grid h1 {
+    font-size: 3em;
+    color: var(--primary-color);
+}
+
+.dashboard-grid h3 {
+    margin-top: 0;
+    color: var(--text-color);
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 4px;
+}

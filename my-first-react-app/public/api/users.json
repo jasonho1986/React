@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Mother Fucker",
+    "email": "mmn@example.com",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Miller",
+    "email": "sarah.miller@example.com",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "David Lee",
+    "email": "david.lee@example.com",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "name": "Emily Chen",
+    "email": "emily.chen@example.com",
+    "role": "admin"
+  },
+  {
+    "id": 5,
+    "name": "Michael Brown",
+    "email": "michael.brown@example.com",
+    "role": "user"
+  },
+  {
+    "id": 6,
+    "name": "Jessica Williams",
+    "email": "jessica.williams@example.com",
+    "role": "user"
+  },
+  {
+    "id": 7,
+    "name": "Christopher Green",
+    "email": "chris.green@example.com",
+    "role": "admin"
+  },
+  {
+    "id": 8,
+    "name": "Laura White",
+    "email": "laura.white@example.com",
+    "role": "user"
+  },
+  {
+    "id": 9,
+    "name": "Ryan Clark",
+    "email": "ryan.clark@example.com",
+    "role": "user"
+  },
+  {
+    "id": 10,
+    "name": "Olivia Hall",
+    "email": "olivia.hall@example.com",
+    "role": "user"
+  }
+]

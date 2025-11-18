@@ -1,0 +1,288 @@
+.chat-app {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+/* --- Sidebar Styling --- */
+.sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 1.2em;
+    color: #1c1e21;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.room-list, .user-list {
+    margin-bottom: 20px;
+}
+
+.room-item, .user-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.95em;
+}
+
+.room-item:hover {
+    background-color: #f0f2f5;
+}
+
+.room-item.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+.unread-badge {
+    margin-left: auto;
+    background-color: #ff0000;
+    color: white;
+    font-size: 0.7em;
+    padding: 2px 6px;
+    border-radius: 10px;
+    line-height: 1;
+}
+
+/* --- User Status Styling --- */
+.status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+.status-indicator.online {
+    background-color: #4CAF50; /* Green */
+}
+
+.status-indicator.typing {
+    background-color: #FFC107; /* Yellow/Orange */
+}
+
+.status-indicator.offline {
+    background-color: #9e9e9e; /* Gray */
+}
+
+.typing-indicator {
+    font-style: italic;
+    color: #6c757d;
+    margin-left: 5px;
+    font-size: 0.8em;
+}
+
+/* --- Main Chat Area Styling --- */
+.chat-main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.chat-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.chat-header h1 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.message-list {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Message Styling --- */
+.message {
+    max-width: 70%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+    position: relative;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8em;
+    margin-bottom: 5px;
+}
+
+.message-user {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.message-timestamp {
+    color: #6c757d;
+}
+
+.message-content {
+    word-wrap: break-word;
+}
+
+.other-user {
+    align-self: flex-start;
+    background-color: #ffffff;
+    border: 1px solid #e5e5ea;
+    border-bottom-left-radius: 2px;
+}
+
+.current-user {
+    align-self: flex-end;
+    background-color: #007bff;
+    color: white;
+    border-bottom-right-radius: 2px;
+}
+
+.current-user .message-user {
+    color: #e5e5ea;
+}
+
+/* --- Reply Styling --- */
+.message-reply-preview {
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 5px;
+    margin-bottom: 5px;
+    border-left: 3px solid #007bff;
+    font-size: 0.85em;
+    color: #6c757d;
+    border-radius: 3px;
+}
+
+.current-user .message-reply-preview {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-left-color: #ffffff;
+    color: #e5e5ea;
+}
+
+/* --- Reactions Styling --- */
+.message-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.message-reactions {
+    display: flex;
+    gap: 5px;
+    font-size: 0.8em;
+}
+
+.reaction-badge {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 2px 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.current-user .reaction-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.reaction-badge:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.message-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    margin-left: 5px;
+    padding: 2px 5px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.message-actions button:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.current-user .message-actions button {
+    color: white;
+}
+
+.current-user .message-actions button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Footer and Input Styling --- */
+.chat-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #ddd;
+    background-color: #ffffff;
+}
+
+.reply-context {
+    background-color: #f0f2f5;
+    padding: 8px 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+.reply-context button {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 3px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8em;
+}
+
+.message-form {
+    display: flex;
+    gap: 10px;
+}
+
+.message-form input {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 1em;
+}
+
+.message-form button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-weight: bold;
+}
+
+.message-form button:hover {
+    background-color: #0056b3;
+}

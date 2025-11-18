@@ -1,0 +1,85 @@
+import { useState } from 'react';
+
+function DynamicList() {
+  const [items, setItems] = useState([
+    { id: 1, name: 'Apple', category: 'fruit' },
+    { id: 2, name: 'Carrot', category: 'vegetable' },
+    { id: 3, name: 'Banana', category: 'fruit' }
+  ]);
+
+  const [newItem, setNewItem] = useState("");
+
+  const handleListClick = (e) => {
+    // Event delegation - handle clicks on list items
+    const listItem = e.target.closest('li');
+    if (!listItem) return;
+
+    // Use dataset.id to get the string, then convert to number
+    const itemId = parseInt(listItem.dataset.id); 
+    const action = e.target.dataset.action;
+
+    if (action === 'delete') {
+      setItems(prev => prev.filter(item => item.id !== itemId));
+    } else if (action === 'edit') {
+      const newName = prompt('Enter new name');
+      if (newName) {
+        setItems(prev => prev.map(item =>
+          item.id === itemId ? { ...item, name: newName } : item
+        ));
+      }
+    }
+  };
+
+  const addItem = () => {
+    if (newItem.trim()) {
+      setItems(prev => [...prev, {
+        id: Date.now(), // Use Date.now() for a unique ID
+        name: newItem,
+        category: 'other'
+      }]);
+      setNewItem('');
+    }
+  };
+  
+  // The return statement must be inside the function body
+  return ( 
+    <div>
+      <h1>Dynamic List</h1> {/* Added a heading for clarity */}
+      <input
+        value={newItem}
+        onChange={(e) => setNewItem(e.target.value)}
+        placeholder="Add new item"
+        // Handle 'Enter' key press to submit
+        onKeyDown={(e) => e.key === 'Enter' && addItem()} 
+      />
+      <button onClick={addItem}>Add</button>
+      
+      {/* List container for event delegation */}
+      <ul onClick={handleListClick} style={{ listStyle: 'none', padding: 0 }}>
+        {items.map((item) => (
+          <li
+            key={item.id}
+            data-id={item.id} // Custom data attribute for item ID
+            style={{
+              padding: '10px',
+              border: '1px solid #ccc',
+              margin: '5px 0',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+            }}
+          >
+            <span>{item.name} ({item.category})</span>
+            <div>
+              {/* Buttons with data-action for handling in handleListClick */}
+              <button data-action="edit">Edit</button>
+              <button data-action="delete" style={{ marginLeft: '5px' }}>Delete</button>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export default DynamicList;

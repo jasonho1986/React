@@ -1,0 +1,17 @@
+let grade = String(prompt("Enter your grade: ")).toUpperCase();
+
+switch (grade) {
+    case "A":
+        console.log("Excellent!");
+        break;
+    case "B":
+        console.log("Good job!");
+        break;
+    case "C":
+        console.log("You passed!");
+        break;
+    default:
+        console.log("Keep trying!");
+        // The 'break' here is redundant as it's the last case.
+}
+
